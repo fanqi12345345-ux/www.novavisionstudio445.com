@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Design Studio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- 导航栏 -->
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-indigo-600">Global Design Studio</h1>
+      <nav class="space-x-6">
+        <a href="#home" class="hover:text-indigo-600">首页</a>
+        <a href="#about" class="hover:text-indigo-600">关于我们</a>
+        <a href="#brands" class="hover:text-indigo-600">品牌</a>
+        <a href="#jobs" class="hover:text-indigo-600">招聘</a>
+        <a href="#contact" class="hover:text-indigo-600">联系方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 宣传大图 -->
+  <section id="home" class="h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://picsum.photos/1600/900?random=1');">
+    <div class="bg-black bg-opacity-50 p-8 rounded-lg text-center text-white">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">From London to Los Angeles</h2>
+      <p class="text-lg mb-6">Creating Global Design Experiences</p>
+      <a href="#about" class="bg-indigo-600 px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700">了解更多</a>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="py-16 bg-gray-50">
+    <div class="container mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-8 text-indigo-600">关于我们</h3>
+      <p class="max-w-3xl mx-auto mb-6">
+        Global Design Studio 是一家国际化的创意设计公司。<br>
+        我们的总部位于 <strong>伦敦</strong>，并在 <strong>洛杉矶</strong> 设有分部。<br>
+        我们专注于视觉设计、品牌策划和用户体验，为客户打造全球化的设计体验。
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
+        <div class="p-6 bg-white shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold mb-2">伦敦总部</h4>
+          <p>1100 Sutton Way, London, UK</p>
+        </div>
+        <div class="p-6 bg-white shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold mb-2">洛杉矶分部</h4>
+          <p>Beverly Hills, Los Angeles, CA, USA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 旗下品牌 -->
+  <section id="brands" class="py-16">
+    <div class="container mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-8 text-indigo-600">旗下品牌</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <img src="https://picsum.photos/200?random=2" alt="Brand 1" class="mx-auto mb-4 rounded-lg">
+          <h4 class="font-bold text-xl">Brand A</h4>
+          <p class="text-gray-600">专注于平面设计与广告创意。</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <img src="https://picsum.photos/200?random=3" alt="Brand 2" class="mx-auto mb-4 rounded-lg">
+          <h4 class="font-bold text-xl">Brand B</h4>
+          <p class="text-gray-600">提供 UI/UX 设计与数字体验方案。</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <img src="https://picsum.photos/200?random=4" alt="Brand 3" class="mx-auto mb-4 rounded-lg">
+          <h4 class="font-bold text-xl">Brand C</h4>
+          <p class="text-gray-600">专注时尚设计与品牌视觉。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 招聘 -->
+  <section id="jobs" class="py-16 bg-gray-50">
+    <div class="container mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-8 text-indigo-600">招聘信息</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold mb-2">平面设计师</h4>
+          <p class="mb-4 text-gray-600">负责广告视觉与品牌设计</p>
+          <a href="mailto:hr@designstudio.com" class="text-indigo-600 font-semibold hover:underline">立即申请</a>
+        </div>
+        <div class="bg-white p-6 shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold mb-2">UI/UX 设计师</h4>
+          <p class="mb-4 text-gray-600">负责网页与移动端体验设计</p>
+          <a href="mailto:hr@designstudio.com" class="text-indigo-600 font-semibold hover:underline">立即申请</a>
+        </div>
+        <div class="bg-white p-6 shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold mb-2">项目经理</h4>
+          <p class="mb-4 text-gray-600">负责项目进度与客户沟通</p>
+          <a href="mailto:hr@designstudio.com" class="text-indigo-600 font-semibold hover:underline">立即申请</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section id="contact" class="py-16">
+    <div class="container mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-8 text-indigo-600">联系方式</h3>
+      <p class="mb-4">邮箱：contact@designstudio.com</p>
+      <p class="mb-4">电话：+44 20 1234 5678 (London) | +1 310 123 4567 (Los Angeles)</p>
+      <p>地址：1100 Sutton Way, London, UK | Beverly Hills, Los Angeles, CA, USA</p>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>© 2025 Global Design Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
